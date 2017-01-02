@@ -8,7 +8,8 @@
 ### Backlog -> Ready for Work
 
 1. Pick any card from ~top of 'Backlog', and carefully examine its contents.
-2. You may move the card from 'Backlog' to 'Ready for Work' IFF you feel that there is enough information provided for you to fully complete the task. 
+2. Please ensure that the card has at least one of 'bug' or 'feature' label.
+3. You may move the card from 'Backlog' to 'Ready for Work' IFF you feel that there is enough information provided for you to fully complete the task. 
 
 Please be VERY careful when doing this, as this is the most important transition on the board. IF you find that more information / clarification is required in the card, please post a comment on the card asking for such. 
 
@@ -23,7 +24,10 @@ Please be VERY careful when doing this, as this is the most important transition
 
 ### In Progress -> Code Review
 
-1. When you believe you have completed the development work AND individual testing on your local machine, you can move the card to 'Code Review'
+1. Create a new branch off of master. Name it: \<fix/feat\>SR-\<TRELLO_CARD_NO.\>. For eg. if my card no. 4, and it has a label 'bug', the name of the branch would be fix/SR-4. If it had the label 'feature', it would instead be: feat/SR-4.
+2. Do all the dev work on this branch. You may NOT directly change QA or MASTER except under extremely rare circumstances.
+2. When you believe you have completed the development work AND individual testing on your local machine, you may create a pull request on GitHub and add at least 2 other developers of your choice as reviewers.
+3. At this point, you can move the card to 'Code Review'.
 
 Note: If some adjustments are required after code review feedback, please move the card back to 'In Progress' and redo this process. 
 
