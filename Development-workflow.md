@@ -26,9 +26,9 @@ Please be VERY careful when doing this, as this is the most important transition
 
 1. Create a new branch off of master. Name it: \<fix/feat\>SR-\<TRELLO_CARD_NO.\>. For eg. if my card no. 4, and it has a label 'bug', the name of the branch would be fix/SR-4. If it had the label 'feature', it would instead be: feat/SR-4.
 2. Update the card by adding this branch to the card in trello
-2. Do all the dev work on this branch. You may NOT directly change QA or MASTER except under extremely rare circumstances.
-2. When you believe you have completed the development work AND individual testing on your local machine, you may create a pull request on GitHub and add at least 2 other developers of your choice as reviewers.
-3. At this point, you can move the card to 'Code Review'.
+3. Do all the dev work on this branch. You may NOT directly change QA or MASTER except under extremely rare circumstances.
+4. When you believe you have completed the development work AND individual testing on your local machine, you may create a pull request on GitHub and add at least 2 other developers of your choice as reviewers.
+5. At this point, you can move the card to 'Code Review'.
 
 Note: If some adjustments are required after code review feedback, please move the card back to 'In Progress' and redo this process. 
 
