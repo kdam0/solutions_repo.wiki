@@ -62,5 +62,3 @@ If you are the original developer:
 3. Create a deployment request [here](https://trello.com/b/Gb5ai7OT/devops-release) and link your card with this one.
 4. Once the card has been successfully deployed, check in the production site to make sure its working as expected.
 5. If everything is okay, you may move this card into 'Done'
-
-***
